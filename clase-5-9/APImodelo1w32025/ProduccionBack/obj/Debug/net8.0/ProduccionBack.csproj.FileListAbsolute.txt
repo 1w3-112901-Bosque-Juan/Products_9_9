@@ -1,0 +1,62 @@
+D:\UTN\TUP PROG II\2024\Material\Semana 05\ProduccionBack\obj\Debug\net8.0\ProduccionBack.csproj.AssemblyReference.cache
+D:\UTN\TUP PROG II\2024\Material\Semana 05\ProduccionBack\obj\Debug\net8.0\ProduccionBack.GeneratedMSBuildEditorConfig.editorconfig
+D:\UTN\TUP PROG II\2024\Material\Semana 05\ProduccionBack\obj\Debug\net8.0\ProduccionBack.AssemblyInfoInputs.cache
+D:\UTN\TUP PROG II\2024\Material\Semana 05\ProduccionBack\obj\Debug\net8.0\ProduccionBack.AssemblyInfo.cs
+D:\UTN\TUP PROG II\2024\Material\Semana 05\ProduccionBack\obj\Debug\net8.0\ProduccionBack.csproj.CoreCompileInputs.cache
+D:\UTN\TUP PROG II\2024\Material\Semana 05\ProduccionBack\bin\Debug\net8.0\ProduccionBack.deps.json
+D:\UTN\TUP PROG II\2024\Material\Semana 05\ProduccionBack\bin\Debug\net8.0\ProduccionBack.dll
+D:\UTN\TUP PROG II\2024\Material\Semana 05\ProduccionBack\bin\Debug\net8.0\ProduccionBack.pdb
+D:\UTN\TUP PROG II\2024\Material\Semana 05\ProduccionBack\obj\Debug\net8.0\ProduccionBack.dll
+D:\UTN\TUP PROG II\2024\Material\Semana 05\ProduccionBack\obj\Debug\net8.0\refint\ProduccionBack.dll
+D:\UTN\TUP PROG II\2024\Material\Semana 05\ProduccionBack\obj\Debug\net8.0\ProduccionBack.pdb
+D:\UTN\TUP PROG II\2024\Material\Semana 05\ProduccionBack\obj\Debug\net8.0\ref\ProduccionBack.dll
+D:\UTN\TUP PROG II\2024\Material\Semana 05\API modelo\ProduccionBack\bin\Debug\net8.0\ProduccionBack.deps.json
+D:\UTN\TUP PROG II\2024\Material\Semana 05\API modelo\ProduccionBack\bin\Debug\net8.0\ProduccionBack.dll
+D:\UTN\TUP PROG II\2024\Material\Semana 05\API modelo\ProduccionBack\bin\Debug\net8.0\ProduccionBack.pdb
+D:\UTN\TUP PROG II\2024\Material\Semana 05\API modelo\ProduccionBack\obj\Debug\net8.0\ProduccionBack.csproj.AssemblyReference.cache
+D:\UTN\TUP PROG II\2024\Material\Semana 05\API modelo\ProduccionBack\obj\Debug\net8.0\ProduccionBack.GeneratedMSBuildEditorConfig.editorconfig
+D:\UTN\TUP PROG II\2024\Material\Semana 05\API modelo\ProduccionBack\obj\Debug\net8.0\ProduccionBack.AssemblyInfoInputs.cache
+D:\UTN\TUP PROG II\2024\Material\Semana 05\API modelo\ProduccionBack\obj\Debug\net8.0\ProduccionBack.AssemblyInfo.cs
+D:\UTN\TUP PROG II\2024\Material\Semana 05\API modelo\ProduccionBack\obj\Debug\net8.0\ProduccionBack.csproj.CoreCompileInputs.cache
+D:\UTN\TUP PROG II\2024\Material\Semana 05\API modelo\ProduccionBack\obj\Debug\net8.0\ProduccionBack.dll
+D:\UTN\TUP PROG II\2024\Material\Semana 05\API modelo\ProduccionBack\obj\Debug\net8.0\refint\ProduccionBack.dll
+D:\UTN\TUP PROG II\2024\Material\Semana 05\API modelo\ProduccionBack\obj\Debug\net8.0\ProduccionBack.pdb
+D:\UTN\TUP PROG II\2024\Material\Semana 05\API modelo\ProduccionBack\obj\Debug\net8.0\ref\ProduccionBack.dll
+D:\UTN\ProgramacionII\2024\2Cuatrimestre\API modelo1w3\ProduccionBack\bin\Debug\net8.0\ProduccionBack.deps.json
+D:\UTN\ProgramacionII\2024\2Cuatrimestre\API modelo1w3\ProduccionBack\bin\Debug\net8.0\ProduccionBack.dll
+D:\UTN\ProgramacionII\2024\2Cuatrimestre\API modelo1w3\ProduccionBack\bin\Debug\net8.0\ProduccionBack.pdb
+D:\UTN\ProgramacionII\2024\2Cuatrimestre\API modelo1w3\ProduccionBack\obj\Debug\net8.0\ProduccionBack.csproj.AssemblyReference.cache
+D:\UTN\ProgramacionII\2024\2Cuatrimestre\API modelo1w3\ProduccionBack\obj\Debug\net8.0\ProduccionBack.GeneratedMSBuildEditorConfig.editorconfig
+D:\UTN\ProgramacionII\2024\2Cuatrimestre\API modelo1w3\ProduccionBack\obj\Debug\net8.0\ProduccionBack.AssemblyInfoInputs.cache
+D:\UTN\ProgramacionII\2024\2Cuatrimestre\API modelo1w3\ProduccionBack\obj\Debug\net8.0\ProduccionBack.AssemblyInfo.cs
+D:\UTN\ProgramacionII\2024\2Cuatrimestre\API modelo1w3\ProduccionBack\obj\Debug\net8.0\ProduccionBack.csproj.CoreCompileInputs.cache
+D:\UTN\ProgramacionII\2024\2Cuatrimestre\API modelo1w3\ProduccionBack\obj\Debug\net8.0\ProduccionBack.dll
+D:\UTN\ProgramacionII\2024\2Cuatrimestre\API modelo1w3\ProduccionBack\obj\Debug\net8.0\refint\ProduccionBack.dll
+D:\UTN\ProgramacionII\2024\2Cuatrimestre\API modelo1w3\ProduccionBack\obj\Debug\net8.0\ProduccionBack.pdb
+D:\UTN\ProgramacionII\2024\2Cuatrimestre\API modelo1w3\ProduccionBack\obj\Debug\net8.0\ref\ProduccionBack.dll
+D:\UTN\ProgramacionII\2025\2Cuatrimestre\API modelo1w3\ProduccionBack\bin\Debug\net8.0\ProduccionBack.deps.json
+D:\UTN\ProgramacionII\2025\2Cuatrimestre\API modelo1w3\ProduccionBack\bin\Debug\net8.0\ProduccionBack.dll
+D:\UTN\ProgramacionII\2025\2Cuatrimestre\API modelo1w3\ProduccionBack\bin\Debug\net8.0\ProduccionBack.pdb
+D:\UTN\ProgramacionII\2025\2Cuatrimestre\API modelo1w3\ProduccionBack\obj\Debug\net8.0\ProduccionBack.csproj.AssemblyReference.cache
+D:\UTN\ProgramacionII\2025\2Cuatrimestre\API modelo1w3\ProduccionBack\obj\Debug\net8.0\ProduccionBack.GeneratedMSBuildEditorConfig.editorconfig
+D:\UTN\ProgramacionII\2025\2Cuatrimestre\API modelo1w3\ProduccionBack\obj\Debug\net8.0\ProduccionBack.AssemblyInfoInputs.cache
+D:\UTN\ProgramacionII\2025\2Cuatrimestre\API modelo1w3\ProduccionBack\obj\Debug\net8.0\ProduccionBack.AssemblyInfo.cs
+D:\UTN\ProgramacionII\2025\2Cuatrimestre\API modelo1w3\ProduccionBack\obj\Debug\net8.0\ProduccionBack.csproj.CoreCompileInputs.cache
+D:\UTN\ProgramacionII\2025\2Cuatrimestre\API modelo1w3\ProduccionBack\obj\Debug\net8.0\ProduccionBack.dll
+D:\UTN\ProgramacionII\2025\2Cuatrimestre\API modelo1w3\ProduccionBack\obj\Debug\net8.0\refint\ProduccionBack.dll
+D:\UTN\ProgramacionII\2025\2Cuatrimestre\API modelo1w3\ProduccionBack\obj\Debug\net8.0\ProduccionBack.pdb
+D:\UTN\ProgramacionII\2025\2Cuatrimestre\API modelo1w3\ProduccionBack\obj\Debug\net8.0\ref\ProduccionBack.dll
+C:\Users\Usuario\Desktop\TUP\2do_Semestre\Programación II\tasks\Ejercicios_Unidad_2\clase-5-9\APImodelo1w32025\ProduccionBack\obj\Debug\net8.0\ProduccionBack.csproj.AssemblyReference.cache
+C:\Users\Usuario\Desktop\TUP\2do_Semestre\Programación II\tasks\Ejercicios_Unidad_2\clase-5-9\APImodelo1w32025\ProduccionBack\obj\Debug\net8.0\ProduccionBack.Properties.Resources.resources
+C:\Users\Usuario\Desktop\TUP\2do_Semestre\Programación II\tasks\Ejercicios_Unidad_2\clase-5-9\APImodelo1w32025\ProduccionBack\obj\Debug\net8.0\ProduccionBack.csproj.GenerateResource.cache
+C:\Users\Usuario\Desktop\TUP\2do_Semestre\Programación II\tasks\Ejercicios_Unidad_2\clase-5-9\APImodelo1w32025\ProduccionBack\obj\Debug\net8.0\ProduccionBack.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Desktop\TUP\2do_Semestre\Programación II\tasks\Ejercicios_Unidad_2\clase-5-9\APImodelo1w32025\ProduccionBack\obj\Debug\net8.0\ProduccionBack.AssemblyInfoInputs.cache
+C:\Users\Usuario\Desktop\TUP\2do_Semestre\Programación II\tasks\Ejercicios_Unidad_2\clase-5-9\APImodelo1w32025\ProduccionBack\obj\Debug\net8.0\ProduccionBack.AssemblyInfo.cs
+C:\Users\Usuario\Desktop\TUP\2do_Semestre\Programación II\tasks\Ejercicios_Unidad_2\clase-5-9\APImodelo1w32025\ProduccionBack\obj\Debug\net8.0\ProduccionBack.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Desktop\TUP\2do_Semestre\Programación II\tasks\Ejercicios_Unidad_2\clase-5-9\APImodelo1w32025\ProduccionBack\obj\Debug\net8.0\ProduccionBack.dll
+C:\Users\Usuario\Desktop\TUP\2do_Semestre\Programación II\tasks\Ejercicios_Unidad_2\clase-5-9\APImodelo1w32025\ProduccionBack\obj\Debug\net8.0\refint\ProduccionBack.dll
+C:\Users\Usuario\Desktop\TUP\2do_Semestre\Programación II\tasks\Ejercicios_Unidad_2\clase-5-9\APImodelo1w32025\ProduccionBack\obj\Debug\net8.0\ProduccionBack.pdb
+C:\Users\Usuario\Desktop\TUP\2do_Semestre\Programación II\tasks\Ejercicios_Unidad_2\clase-5-9\APImodelo1w32025\ProduccionBack\bin\Debug\net8.0\ProduccionBack.deps.json
+C:\Users\Usuario\Desktop\TUP\2do_Semestre\Programación II\tasks\Ejercicios_Unidad_2\clase-5-9\APImodelo1w32025\ProduccionBack\bin\Debug\net8.0\ProduccionBack.dll
+C:\Users\Usuario\Desktop\TUP\2do_Semestre\Programación II\tasks\Ejercicios_Unidad_2\clase-5-9\APImodelo1w32025\ProduccionBack\bin\Debug\net8.0\ProduccionBack.pdb
+C:\Users\Usuario\Desktop\TUP\2do_Semestre\Programación II\tasks\Ejercicios_Unidad_2\clase-5-9\APImodelo1w32025\ProduccionBack\obj\Debug\net8.0\ref\ProduccionBack.dll
